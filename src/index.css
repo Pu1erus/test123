@@ -1,1 +1,30 @@
 @import "tailwindcss";
+
+@theme {
+  --color-focus: #e74c3c;
+  --color-focus-light: #fadbd8;
+  --color-focus-dark: #c0392b;
+  --color-short-break: #27ae60;
+  --color-short-break-light: #d5f5e3;
+  --color-short-break-dark: #1e8449;
+  --color-long-break: #2980b9;
+  --color-long-break-light: #d6eaf8;
+  --color-long-break-dark: #1f618d;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.timer-ring {
+  transition: stroke-dashoffset 1s linear;
+}
+
+@keyframes pulse-soft {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+.animate-pulse-soft {
+  animation: pulse-soft 2s ease-in-out infinite;
+}
